@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <title>Vice District</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span>VICE</span><b>DISTRICT</b></div>
+    <div class="stats">
+      <div id="money">$ 014250</div>
+      <div id="wanted" aria-label="wanted level">☆☆☆☆☆</div>
+      <div class="bars"><i id="health"></i></div>
+    </div>
+  </div>
+
+  <div id="mission" class="panel">
+    <small>АКТИВНЕ ЗАВДАННЯ</small>
+    <strong id="missionTitle">Перше колесо</strong>
+    <span id="missionText">Дістанься до жовтого маркера</span>
+  </div>
+
+  <div id="carPrompt">ВХОДУЧИ ДО МАШИНУ · E</div>
+
+  <div id="joystick"><div id="stick"></div></div>
+  <div id="actionPad">
+    <button id="enterBtn" class="round action">ВХІД</button>
+    <button id="shootBtn" class="round shoot">●</button>
+  </div>
+
+  <div id="desktopHelp">WASD — рух · E — машина · ЛКМ — постріл</div>
+
+  <div id="menu">
+    <div class="menuCard">
+      <p class="eyebrow">ЛАСКАВО ПРОСИМО ДО</p>
+      <h1><span>VICE</span> DISTRICT</h1>
+      <p>Відкритий міський драйв, місії та хаос без обмежень.</p>
+      <button id="playBtn">Грати</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
